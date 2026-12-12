@@ -25,7 +25,10 @@
     .now { display: inline-block; font-size: 0.95rem; color: var(--muted); border: 1px solid var(--rule); border-radius: 999px; padding: 0.2rem 0.8rem; margin: 0 0 1.25rem; }
     .creds { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1.25rem; }
     .creds .now { margin: 0; }
-    .now.cert { color: var(--fg); border-color: var(--accent); font-weight: 600; }
+    .creds { align-items: center; }
+    .badge { display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--fg); border: 1px solid var(--accent); border-radius: 12px; padding: 0.35rem 0.85rem 0.35rem 0.4rem; font-size: 0.92rem; line-height: 1.3; }
+    .badge img { width: 44px; height: 44px; flex: none; }
+    .badge .verify { color: var(--link); text-decoration: underline; }
     .lede { font-size: 1.1rem; margin: 0 0 1.5rem; }
     .cta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0 0 1rem; }
     .cta a { text-decoration: none; padding: 0.55rem 1rem; border-radius: 8px; border: 1px solid var(--rule); font-weight: 600; }
@@ -57,7 +60,10 @@
   <h1>Etienne Deneault</h1>
   <p class="role">Principal Engineer · Cloud Architect · Full-Stack Engineer</p>
   <div class="creds">
-    <span class="now cert">Google Cloud Certified · Professional Cloud Architect</span>
+    <a class="badge" href="https://www.credly.com/badges/91494172-1a2d-4bc5-b159-0d1ccdb69e5b/public_url" title="Verify on Credly">
+      <img src="https://images.credly.com/size/340x340/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png" alt="Google Cloud Certified Professional Cloud Architect badge" width="44" height="44">
+      <span><strong>Google Cloud Certified</strong><br>Professional Cloud Architect · <span class="verify">verify on Credly</span></span>
+    </a>
     <span class="now">In progress: Claude AI Architect certification</span>
   </div>
   <p class="lede">Deneault Labs is my engineering practice. I design and build cloud platforms that
