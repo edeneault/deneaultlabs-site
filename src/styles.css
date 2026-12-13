@@ -1,0 +1,40 @@
+:root {
+  --bg: #ffffff; --fg: #1d2330; --muted: #5b6475; --link: #1a56c4; --accent: #1a56c4;
+  --rule: #d9dde5; --card: #f5f7fa;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #11151c; --fg: #e4e8ef; --muted: #9aa3b2; --link: #7fb0ff; --accent: #7fb0ff; --rule: #2a313d; --card: #171c25; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 4rem 1.25rem 3rem; }
+a { color: var(--link); }
+p { margin: 0 0 1rem; }
+
+.brand { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 3rem; font-weight: 600; letter-spacing: 0.01em; }
+.brand .logo { flex: none; }
+
+h1 { font-size: clamp(2rem, 5vw, 2.6rem); line-height: 1.15; margin: 0 0 0.5rem; }
+.role { color: var(--accent); font-weight: 600; margin: 0 0 1.25rem; font-size: 1.1rem; }
+.lede { font-size: 1.1rem; margin: 0 0 1.5rem; }
+
+.creds { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 0 0 1.25rem; }
+.pill { display: inline-block; font-size: 0.95rem; color: var(--muted); border: 1px solid var(--rule); border-radius: 999px; padding: 0.2rem 0.8rem; }
+.badge { display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--fg); border: 1px solid var(--accent); border-radius: 12px; padding: 0.35rem 0.85rem 0.35rem 0.4rem; font-size: 0.92rem; line-height: 1.3; }
+.badge img { width: 44px; height: 44px; flex: none; }
+.badge .verify { color: var(--link); text-decoration: underline; }
+
+.cta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0 0 1rem; }
+.cta a { text-decoration: none; padding: 0.55rem 1rem; border-radius: 8px; border: 1px solid var(--rule); font-weight: 600; }
+.cta a.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+
+h2 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 3.5rem 0 1rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1rem; }
+.card { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 1.1rem 1.25rem; }
+.card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+.card p { margin: 0 0 0.6rem; }
+.card p:last-child { margin-bottom: 0; }
+.card .links { font-size: 0.95rem; }
+
+footer { margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.95rem; }
