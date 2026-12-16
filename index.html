@@ -1,123 +1,25 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Deneault Labs · Etienne Deneault, Principal Engineer, Cloud Architect &amp; Full-Stack Engineer</title>
-  <meta name="description" content="Deneault Labs is the engineering practice of Etienne Deneault, principal engineer, cloud architect and full-stack engineer: cloud platforms, web applications, infrastructure as code and production AI agents.">
-  <link rel="icon" href="logo.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <meta property="og:title" content="Deneault Labs · Etienne Deneault">
-  <meta property="og:description" content="Principal engineer, cloud architect and full-stack engineer. Cloud platforms, web applications, infrastructure as code and production AI agents.">
-  <meta property="og:image" content="https://deneaultlabs.com/logo-512.png">
-  <meta property="og:url" content="https://deneaultlabs.com/">
-  <style>
-    :root { --bg: #ffffff; --fg: #1d2330; --muted: #5b6475; --link: #1a56c4; --accent: #1a56c4; --rule: #d9dde5; --card: #f5f7fa; color-scheme: light dark; }
-    @media (prefers-color-scheme: dark) { :root { --bg: #11151c; --fg: #e4e8ef; --muted: #9aa3b2; --link: #7fb0ff; --accent: #7fb0ff; --rule: #2a313d; --card: #171c25; } }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
-    main { max-width: 46rem; margin: 0 auto; padding: 4rem 1.25rem 3rem; }
-    a { color: var(--link); }
-    .brand { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 3rem; font-weight: 600; letter-spacing: 0.01em; }
-    .brand .logo { width: 40px; height: 40px; flex: none; }
-    h1 { font-size: clamp(2rem, 5vw, 2.6rem); line-height: 1.15; margin: 0 0 0.5rem; }
-    .role { color: var(--accent); font-weight: 600; margin: 0 0 1.25rem; font-size: 1.1rem; }
-    .now { display: inline-block; font-size: 0.95rem; color: var(--muted); border: 1px solid var(--rule); border-radius: 999px; padding: 0.2rem 0.8rem; margin: 0 0 1.25rem; }
-    .lede { font-size: 1.1rem; margin: 0 0 1.5rem; }
-    .cta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0 0 1rem; }
-    .cta a { text-decoration: none; padding: 0.55rem 1rem; border-radius: 8px; border: 1px solid var(--rule); font-weight: 600; }
-    .cta a.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
-    h2 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 3.5rem 0 1rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1rem; }
-    .card { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 1.1rem 1.25rem; }
-    .card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
-    .card p { margin: 0 0 0.6rem; }
-    .card p:last-child { margin-bottom: 0; }
-    .card .links { font-size: 0.95rem; }
-    ul { margin: 0; padding-left: 1.2rem; }
-    li { margin: 0 0 0.35rem; }
-    p { margin: 0 0 1rem; }
-    footer { margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.95rem; }
-  </style>
-</head>
-<body>
-<main>
-  <div class="brand"><svg class="logo" viewBox="0 0 120 120" width="40" height="40" role="img" aria-label="Deneault Labs logo">
-    <rect width="120" height="120" rx="26" fill="#11151c"/>
-    <g fill="none" stroke-width="10" stroke-linecap="round">
-      <circle cx="44" cy="70" r="15" stroke="#e4e8ef"/>
-      <path d="M59 30 V85" stroke="#e4e8ef"/>
-      <path d="M80 30 V74 Q80 85 91 85" stroke="#7fb0ff"/>
-    </g>
-  </svg> Deneault Labs</div>
-
-  <h1>Etienne Deneault</h1>
-  <p class="role">Principal Engineer · Cloud Architect · Full-Stack Engineer</p>
-  <p class="now">Currently working toward the Claude AI Architect certification</p>
-  <p class="lede">Deneault Labs is my engineering practice. I design and build cloud platforms that
-    are secure by default, defined entirely as code and simple to operate, the applications that run
-    on them, from database to UI, and AI agents in production with the guardrails that real systems
-    need.</p>
-  <div class="cta">
-    <a class="primary" href="mailto:edeneault@gmail.com">Get in touch</a>
-    <a href="https://www.linkedin.com/in/etiennedeneault/">LinkedIn</a>
-    <a href="https://github.com/edeneault">GitHub</a>
-  </div>
-
-  <h2>What I do</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Cloud architecture</h3>
-      <p>Landing zones, organization and network design, identity and access, and cost-aware
-        platforms on Google Cloud.</p>
-    </div>
-    <div class="card">
-      <h3>Platform engineering</h3>
-      <p>Infrastructure as code, CI/CD, GitOps deploys with automatic rollback, observability and
-        runbooks a team can actually follow.</p>
-    </div>
-    <div class="card">
-      <h3>Full-stack applications</h3>
-      <p>Web apps end to end: APIs and data models, back-end services, and front ends in React and
-        Vue, built to be tested, deployed and maintained.</p>
-    </div>
-    <div class="card">
-      <h3>AI agents in production</h3>
-      <p>Self-hosted agent systems with least-privilege access, human approval gates, audit logs
-        and safe, repeatable releases.</p>
-    </div>
-  </div>
-
-  <h2>Work from the lab</h2>
-  <div class="grid">
-    <div class="card">
-      <h3><a href="https://openclaw.deneaultlabs.com/">OpenClaw</a></h3>
-      <p>A self-hosted AI assistant running on Google Cloud. It works across Google Calendar, Gmail
-        and Drive through Telegram and acts only after its owner approves. It's built with
-        architecture decision records, gated plans, pull-based deploys and automatic rollback.</p>
-      <p class="links">
-        <a href="https://openclaw.deneaultlabs.com/">About</a> ·
-        <a href="https://openclaw.deneaultlabs.com/privacy.html">Privacy</a> ·
-        <a href="https://openclaw.deneaultlabs.com/terms.html">Terms</a>
-      </p>
-    </div>
-    <div class="card">
-      <h3>Deneault Labs cloud foundation</h3>
-      <p>The Google Cloud organization behind this lab, with its folders, projects, policies,
-        identity and networking all defined as code.</p>
-    </div>
-  </div>
-
-  <h2>Contact</h2>
-  <p>Open to principal engineering, cloud architecture and full-stack roles, and to advisory work. Email
-    <a href="mailto:edeneault@gmail.com">edeneault@gmail.com</a> or message me on
-    <a href="https://www.linkedin.com/in/etiennedeneault/">LinkedIn</a>.</p>
-
-  <footer>
-    © 2026 Deneault Labs ·
-    <a href="https://openclaw.deneaultlabs.com/privacy.html">OpenClaw privacy</a> ·
-    <a href="https://openclaw.deneaultlabs.com/terms.html">OpenClaw terms</a>
-  </footer>
-</main>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Deneault Labs · Etienne Deneault, Principal Engineer, Cloud Architect &amp; Full-Stack Engineer</title>
+    <meta name="description" content="Deneault Labs is the engineering practice of Etienne Deneault, principal engineer, Google Cloud Certified Professional Cloud Architect and full-stack engineer: cloud platforms, web applications, infrastructure as code and production AI agents." />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0b0e13" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" />
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:title" content="Deneault Labs · Etienne Deneault" />
+    <meta property="og:description" content="Principal engineer, cloud architect and full-stack engineer. Cloud platforms, web applications, infrastructure as code and production AI agents." />
+    <meta property="og:image" content="https://deneaultlabs.com/logo-512.png" />
+    <meta property="og:url" content="https://deneaultlabs.com/" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Deneault Labs: Etienne Deneault, principal engineer and cloud architect. Email edeneault@gmail.com.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
